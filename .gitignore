@@ -1,0 +1,90 @@
+# OS
+.DS_Store
+.DS_Store?
+*.swp
+*.swo
+*~
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+*.iml
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.pytest_cache/
+*.egg-info/
+
+# Java
+*.class
+*.jar
+*.war
+target/
+.gradle/
+*.iml
+
+# Go
+vendor/
+.vendor/
+
+# Logs
+logs/
+*.log
+
+# Builds
+dist/
+build/
+*.o
+*.a
+
+# Misc
+.env
+.env.local
+.env.*.local
+secrets/
+*.key
+*.pem
+*.crt
+*.pfx
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Next.js build artifacts
+.next/
+
+# Local client metadata & sessions
+.gemini/
+.antigravitycli/
+
+# Local wiki database files (Sources & generated markdown)
+data/sources/
+data/wiki/
+
